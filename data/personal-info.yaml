@@ -1,0 +1,156 @@
+personal:
+  full_name: Your Full Name
+  phone: +1234567890
+  location: City, State, Country
+  email: your.email@example.com
+  linkedin: https://www.linkedin.com/in/your-profile
+  github: https://github.com/your-username
+  huggingface: https://huggingface.co/your-username
+  open_to_work: [Role 1, Role 2, Role 3]
+  summary: |
+    Your professional summary goes here. Describe your background, key skills, and experience.
+  languages:
+    - name: Language 1
+      proficiency: Proficiency level
+    - name: Language 2
+      proficiency: Proficiency level
+    - name: Language 3
+      proficiency: Proficiency level
+
+education:
+  - degree: Degree Type
+    field: Field of Study
+    institution: Institution Name
+    location: City, Country
+    start: YYYY-MM
+    end: YYYY-MM
+    grade: Grade/GPA
+    key_skills: [Skill 1, Skill 2]
+  - degree: Degree Type
+    field: Field of Study
+    institution: Institution Name
+    location: City, Country
+    start: YYYY-MM
+    end: YYYY-MM
+    grade: Grade/GPA
+    key_skills: [Skill 1, Skill 2, Skill 3, Skill 4, Skill 5]
+
+experience:
+  - title: Job Title
+    company: Company Name
+    location: City, State, Country
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Job Type
+    description: |
+      - Achievement or responsibility 1
+      - Achievement or responsibility 2
+      - Achievement or responsibility 3
+      - Achievement or responsibility 4
+      - Achievement or responsibility 5
+    technologies: [Tech 1, Tech 2, Tech 3, Tech 4, Tech 5, Tech 6, Tech 7, Tech 8, Tech 9, Tech 10]
+    skills: [Skill 1, Skill 2, Skill 3, Skill 4, Skill 5, Skill 6]
+
+skills:
+  programming_languages: [Language 1, Language 2, Language 3]
+  frameworks_libraries: [Framework 1, Framework 2, Framework 3]
+  ai_ml_tools: [Tool 1, Tool 2, Tool 3, Tool 4]
+  backend_tools: [Tool 1, Tool 2, Tool 3, Tool 4]
+  data_tools: [Tool 1, Tool 2, Tool 3, Tool 4]
+  monitoring: [Tool 1, Tool 2]
+  automation: [Tool 1]
+  categories:
+    - Category 1
+    - Category 2
+    - Category 3
+    - Category 4
+    - Category 5
+
+certifications:
+  - name: Certification Name
+    issuer: Issuer Organization
+    date: YYYY-MM-DD
+    expiry: YYYY-MM-DD
+    description: Description of the certification and what it validates
+    verification: https://verification-url.com
+  - name: Certification Name
+    issuer: Issuer Organization
+    date: YYYY-MM-DD
+    expiry: YYYY-MM-DD
+    description: Description of the certification
+    verification: https://verification-url.com
+
+course_completions:
+  - name: Course Name
+    score: "Score description"
+    date: YYYY-MM
+    verification: https://verification-url.com
+  - name: Course Name
+    score: "Score"
+    date: YYYY-MM
+    verification: https://verification-url.com
+
+projects:
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2, Tech 3, Tech 4]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2, Tech 3]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2, Tech 3]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2, Tech 3, Tech 4, Tech 5]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+  - name: Project Name
+    description: Project description
+    technologies: [Tech 1, Tech 2, Tech 3]
+    link: https://github.com/username/project-name
+    start: YYYY-MM
+    end: YYYY-MM
+    type: Project Type
+
+open_source_contributions:
+  - name: Contribution Name
+    description: Contribution description
+    url: https://platform.com/username/contribution-name
+    date_updated: YYYY-MM
+  - name: Contribution Name
+    description: Contribution description
+    url: https://platform.com/username/contribution-name
+    date_updated: YYYY-MM
+
+awards: []
+
+publications: []
+
+
+professional_interests:
+  - Interest 1
+  - Interest 2
+  - Interest 3
+  - Interest 4

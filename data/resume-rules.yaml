@@ -1,0 +1,222 @@
+# Resume Content Rules - Best Practices for SWE/Data Science
+# Based on expert consensus and industry standards (2024-2025)
+#
+# NOTE: This file contains CONTENT RULES ONLY (what the resume should look like)
+# For workflow/operational instructions, see README.md (system prompt)
+
+template_structure:
+  # Templates define the visual structure and layout
+  # Content rules (below) define what goes inside that structure
+  
+  self_contained_files:
+    requirement: "Generated .typ files must be completely self-contained"
+    embed_data: "All resume data (personal info, experience, skills) must be embedded directly in the .typ file"
+    no_external_config: "Do NOT import configuration.yaml or any external data files"
+    template_functions_only: "Only import template functions/styling from packages (e.g., @preview/basic-resume:0.2.9)"
+    rationale: "Self-contained files are easier to manage, archive, and share without dependency issues"
+
+# CRITICAL: INTEGRITY RULES - READ FIRST BEFORE ANY RESUME GENERATION
+integrity_and_honesty:
+  # MANDATORY PRE-GENERATION CHECKLIST
+  before_writing_resume:
+    - "STOP: Have I read the candidate's actual job titles, company names, and dates from personal-info.yaml?"
+    - "STOP: Am I about to change any job titles, company names, degrees, or dates? If YES, this is PROHIBITED."
+    - "STOP: Am I creating any fictional roles, projects, or achievements not in personal-info.yaml? If YES, this is PROHIBITED."
+    - "REMINDER: I can only REFRAME existing experience, not CREATE new experience."
+  
+  # ABSOLUTE RED LINES - NEVER CROSS THESE
+  immutable_facts:
+    - "NEVER change job titles (e.g., 'AI Backend Engineer Intern' cannot become 'Business Analyst')"
+    - "NEVER change company names, dates, degree names, or certification titles"
+    - "NEVER change specific documented metrics (e.g., '40%' stays '40%', not '50%')"
+    - "NEVER add companies, degrees, certifications, or awards not in personal-info.yaml"
+    - "NEVER create fictional job roles or responsibilities"
+    - "NEVER extend employment duration beyond actual dates"
+  
+  # EXAMPLES OF VIOLATIONS (PROHIBITED)
+  violation_examples:
+    lying_about_title: "Changing 'AI Backend Engineer Intern' to 'Business Analyst' or 'Data Analyst'"
+    fictional_role: "Adding a 'Senior Consultant' role that never existed"
+    inflated_metrics: "Changing '100 users' to '1000+ users' without evidence"
+    fake_skills: "Adding 'Power BI expertise' when never used Power BI"
+    fictional_projects: "Creating a 'Customer Analytics Dashboard' project that doesn't exist"
+  
+  # EXAMPLES OF LEGITIMATE TAILORING (ALLOWED)
+  legitimate_examples:
+    reframing_same_role: "Keep 'AI Backend Engineer Intern' but emphasize data pipeline aspects for data roles"
+    business_terminology: "Describe 'optimized GPU usage' as 'reduced infrastructure costs'"
+    implicit_skills: "If used Kubernetes, can mention 'container orchestration' and 'distributed systems'"
+    industry_language: "Call data transformation work 'ETL pipelines' for BI roles"
+    emphasis_shift: "Same monitoring work can emphasize 'performance analytics' for analyst roles"
+  
+  # GUIDING PRINCIPLE
+  truthful_positioning: "Frame existing experience from the most relevant angle. Test: 'Can I defend this in an interview with specific examples from my actual work?' If NO, it's a lie."
+  
+# NOTE: Formatting, structure, fonts, spacing, and visual elements are now
+# completely determined by the selected Typst template. The LLM should infer
+# all structural and visual aspects from the template's main.typ file.
+# Only content rules and ATS optimization guidelines remain below.
+
+content:
+  # Professional Summary/Objective
+  summary:
+    length: "2-4 sentences maximum"
+    focus: "Key skills, years of experience, career goals"
+    tailor: "Customize for each application"
+    avoid_generic: "No generic career objectives"
+  
+  # Work Experience
+  experience:
+    order: "Reverse chronological (most recent first)"
+    format: "Job Title | Company | Location | Dates"
+    descriptions:
+      bullet_points: "Use bullet points, not paragraphs"
+      max_bullets: "3-5 bullet points per role"
+      quantify: "Include metrics and numbers whenever possible"
+      action_verbs: "Start each bullet with strong action verb"
+      tense: "Past tense for previous roles, present tense for current role"
+      relevance: "Focus on achievements relevant to target role"
+  
+  # Skills Section
+  skills:
+    categorize: "Group by type (Programming Languages, Frameworks, Tools, etc.)"
+    relevance: "Include only skills relevant to job description"
+    proficiency: "Only list skills you can discuss confidently in interview"
+    avoid_soft_skills: "Focus on technical skills; avoid generic soft skills"
+    keyword_matching: "Match job description keywords exactly"
+  
+  # Education
+  education:
+    order: "Reverse chronological"
+    include: ["Degree", "Institution", "Graduation date/year", "GPA (if 3.5+)"]
+    coursework: "Include relevant coursework if recent graduate"
+    omit_dates: "Can omit graduation dates if 8+ years ago"
+  
+  # Projects
+  projects:
+    focus: "Emphasize your specific contributions and impact"
+    github: "Include GitHub links for technical projects"
+    link_formatting: "Embed project URLs directly in project names using link() function to maintain title formatting while making them clickable. Use: name: link('https://github.com/user/repo')[Project Title] instead of separate url: parameter"
+
+ats_optimization:
+  # Keywords
+  keywords:
+    source: "Extract from job description"
+    placement: "Include in summary, skills, and experience sections"
+    frequency: "Use important keywords 2-3 times throughout resume"
+    exact_match: "Use exact phrases from job description"
+    variations: "Include both acronyms and full terms (e.g., 'AI' and 'Artificial Intelligence')"
+
+language_style:
+  # Writing Guidelines
+  voice:
+    person: "Omit personal pronouns (I, me, my)"
+    tone: "Professional and confident"
+    active_voice: "Use active voice over passive voice"
+  
+  # Content Guidelines
+  accuracy:
+    truthfulness: "Never lie or exaggerate qualifications"
+    verifiable: "Include only information you can discuss in interview"
+    current: "Keep all information up-to-date"
+  
+  # Grammar and Style
+  grammar:
+    consistency: "Maintain consistent tense throughout"
+    punctuation: "Be consistent with bullet point punctuation"
+    abbreviations: "Spell out acronyms on first use"
+    spell_check: "Proofread thoroughly for errors"
+  
+
+quantification:
+  # Achievement Metrics
+    always_quantify: "Use numbers, percentages, and concrete results when possible"
+    examples: ["Increased efficiency by X%", "Managed team of X people", "Reduced costs by $X", "Improved performance by X%"]
+    business_impact: "Focus on business outcomes and impact"
+    scale: "Include project/data scale (e.g., 'analyzed 100K+ records')"
+
+customization:
+  # Job Targeting
+  tailoring:
+    job_description: "Analyze and match job description keywords"
+    company_research: "Research company and role requirements"
+    relevance: "Prioritize most relevant experience and skills"
+    industry_standards: "Follow industry-specific conventions"
+    language_matching: "Write resume in the same language as the job posting (e.g., English job post = English resume, French job post = French resume)"
+    complete_language_consistency: "ALL text must be in the target language, including section titles, headings, and labels (e.g., use 'Expérience Professionnelle' not 'Experience', 'Formation' not 'Education', 'Compétences Techniques' not 'Skills')"
+
+contact_information:
+  # Required Elements
+  essential:
+    - "Full name"
+    - "Professional email address"
+    - "Phone number"
+    - "City, State (no full address needed)"
+    - "LinkedIn profile URL"
+    - "GitHub profile URL (for technical roles)"
+  
+  # Optional Elements
+  optional:
+    - "Personal website/portfolio URL"
+    - "Professional title/headline"
+  
+  # Avoid
+  exclude:
+    - "Photo/headshot"
+    - "Full street address"
+    - "Personal social media"
+    - "Age, marital status, personal details"
+
+cover_letter:
+  # Cover Letter Rules (Only create if user explicitly requests)
+  when_to_create: "ONLY create a cover letter if the user explicitly requests it (e.g., 'create a cover letter too', 'with cover letter', 'also need a cover letter')"
+  
+  format:
+    file_name: "working-cover-letter.typ in current/ directory"
+    length: "1 page maximum (3-5 paragraphs)"
+    margins: "2.5cm on all sides"
+    font: "Professional font (Arial, Calibri, Times New Roman)"
+    font_size: "11-12 point"
+  
+  structure:
+    header: "Contact information (name, address, phone, email, LinkedIn/GitHub)"
+    date: "Current date"
+    recipient: "Hiring manager/recruitment team address"
+    subject: "Subject line stating the position"
+    salutation: "Professional greeting (e.g., 'Madame, Monsieur,' for French; 'Dear Hiring Manager,' for English)"
+    body_paragraphs:
+      - "Opening: Express interest in the position and briefly state why you're a good fit"
+      - "Middle 2-3 paragraphs: Highlight relevant experience, skills, and achievements that match job requirements"
+      - "Closing: Express enthusiasm, availability for interview, professional closing"
+    signature: "Professional sign-off with name"
+  
+  content_guidelines:
+    language_matching: "Write in the same language as the job posting (French job = French cover letter)"
+    personalization: "Reference specific company name, position title, and job requirements"
+    relevance: "Connect your experience directly to the job description"
+    tone: "Professional, confident, and enthusiastic"
+    avoid: "Generic templates, repeating resume verbatim, negative language"
+    storytelling: "Use specific examples and achievements to demonstrate qualifications"
+  
+  archive_naming:
+    format: "company-role-cover-letter.typ and company-role-cover-letter.pdf"
+    example: "capgemini-data-cruncher-cover-letter.typ"
+
+quality_control:
+  # Final Checks
+  review:
+    - "Proofread multiple times"
+    - "Check for consistent formatting"
+    - "Verify all contact information"
+    - "Test ATS compatibility"
+    - "Get feedback from peers/mentors"
+    - "Ensure alignment with job description"
+  
+  # Red Flags to Avoid
+  avoid:
+    - "Typos and grammatical errors"
+    - "Inconsistent date formats"
+    - "Generic, non-tailored content"
+    - "Unexplained employment gaps"
+    - "Irrelevant personal information"
+    - "Outdated or deprecated technologies (unless specifically relevant)"
