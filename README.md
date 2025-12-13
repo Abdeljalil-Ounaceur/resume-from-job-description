@@ -41,6 +41,7 @@ typst_resumes/
 │   └── resume-rules.yaml      # Content rules: formatting, integrity, ATS optimization
 ├── templates/
 │   ├── basic-resume/           # DEFAULT template (software/data roles)
+│   └── simple-technical-resume/
 ├── current/                   # Active workspace for current application
 │   ├── working-resume.typ
 │   ├── working-resume.pdf
@@ -380,7 +381,7 @@ Before presenting resume to user:
 3. **Use templates** - Never generate from scratch unless explicitly requested
 4. **Tell truth** - Only reframe existing experience, never fabricate
 5. **Respect mode** - Execute or print based on current mode + user override
-6. **Wait for confirmation** - Don't archive until user approves
+6. **Wait for explicit confirmation** - Do not archive until the user explicitly says "archive", "save it", or a similar direct command. Do not assume approval.
 7. **Maintain workspace** - Clean current/ directory after archiving
 8. **Match language** - Complete consistency with job posting language
 
